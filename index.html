@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ravi Kumar Yadav — AI & ML Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@300;400;500;600&family=Share+Tech+Mono&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div id="scroll-bar"></div>
+
+<!-- PAGE TRANSITION CURTAIN -->
+<div id="pt">
+  <div class="pt-s"></div><div class="pt-s"></div><div class="pt-s"></div>
+  <div class="pt-s"></div><div class="pt-s"></div><div class="pt-s"></div>
+</div>
+
+<div class="scanline"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="bg-canvas"></canvas>
+<div class="noise"></div>
+
+<!-- ═══ NAV ═══ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">RKY<span>.</span>DEV</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-grid-deco">
+    <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle class="rotate-ring" cx="210" cy="210" r="190" stroke="rgba(0,212,255,0.12)" stroke-width="1"/>
+      <circle class="rotate-ring" cx="210" cy="210" r="190" stroke="rgba(0,212,255,0.5)" stroke-width="1" stroke-dasharray="20 30" stroke-linecap="round"/>
+      <circle class="rotate-ring-rev" cx="210" cy="210" r="140" stroke="rgba(0,255,200,0.15)" stroke-width="1"/>
+      <circle class="rotate-ring-rev" cx="210" cy="210" r="140" stroke="rgba(0,255,200,0.6)" stroke-width="1" stroke-dasharray="8 25"/>
+      <circle class="rotate-ring" cx="210" cy="210" r="90" stroke="rgba(0,119,255,0.3)" stroke-width="1" stroke-dasharray="5 15"/>
+      <line x1="210" y1="20" x2="210" y2="400" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+      <line x1="20" y1="210" x2="400" y2="210" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+      <line x1="70" y1="70" x2="350" y2="350" stroke="rgba(0,212,255,0.08)" stroke-width="1"/>
+      <line x1="350" y1="70" x2="70" y2="350" stroke="rgba(0,212,255,0.08)" stroke-width="1"/>
+      <path d="M 60 40 L 40 40 L 40 60" stroke="rgba(0,212,255,0.7)" stroke-width="1.5" fill="none"/>
+      <path d="M 360 40 L 380 40 L 380 60" stroke="rgba(0,212,255,0.7)" stroke-width="1.5" fill="none"/>
+      <path d="M 60 380 L 40 380 L 40 360" stroke="rgba(0,212,255,0.7)" stroke-width="1.5" fill="none"/>
+      <path d="M 360 380 L 380 380 L 380 360" stroke="rgba(0,212,255,0.7)" stroke-width="1.5" fill="none"/>
+      <polygon points="210,180 230,210 210,240 190,210" stroke="rgba(0,212,255,0.8)" stroke-width="1.5" fill="rgba(0,212,255,0.07)"/>
+      <circle cx="210" cy="20" r="3" fill="rgba(0,212,255,0.7)"/>
+      <circle cx="315" cy="55" r="2" fill="rgba(0,255,200,0.5)"/>
+      <circle cx="390" cy="155" r="2" fill="rgba(0,212,255,0.5)"/>
+      <circle cx="390" cy="265" r="2" fill="rgba(0,255,200,0.5)"/>
+      <circle cx="315" cy="365" r="2" fill="rgba(0,212,255,0.5)"/>
+      <circle cx="210" cy="400" r="3" fill="rgba(0,212,255,0.7)"/>
+      <circle cx="105" cy="365" r="2" fill="rgba(0,255,200,0.5)"/>
+      <circle cx="30" cy="265" r="2" fill="rgba(0,212,255,0.5)"/>
+      <circle cx="30" cy="155" r="2" fill="rgba(0,255,200,0.5)"/>
+      <circle cx="105" cy="55" r="2" fill="rgba(0,212,255,0.5)"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <div class="hero-tag">AVAILABLE FOR WORK</div>
+    <h1>Ravi Kumar<br><span class="highlight">Yadav</span></h1>
+    <div class="hero-subtitle">// AI &amp; Machine Learning Developer</div>
+    <p class="hero-desc">Building intelligent systems that turn raw data into real decisions. Specialising in deep learning, NLP, and production-grade ML pipelines — crafting AI that doesn't just demo well, but ships.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">3+</div><div class="stat-label">Years Exp</div></div>
+      <div><div class="stat-num">20+</div><div class="stat-label">Projects</div></div>
+      <div><div class="stat-num">10+</div><div class="stat-label">Tech Stack</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="sec-wrap">
+    <div class="about-layout">
+
+      <!-- Left: hex avatar — slides in from left, no delay -->
+      <div class="anim from-left">
+        <div class="about-visual">
+          <div class="about-hex">
+            <div class="hex-ring-b"></div>
+            <div class="hex-ring-a"></div>
+            <div class="hex-bg"></div>
+            <div class="hex-initials">RKY</div>
+          </div>
+          <div class="about-badge ab1">⚡ ML Engineer</div>
+          <div class="about-badge ab2">🧠 AI Developer</div>
+        </div>
+      </div>
+
+      <!-- Right: text — slides in from right, no delay -->
+      <div class="anim from-right">
+        <div class="sec-label">01 // Who I Am</div>
+        <h2 class="sec-title">Building AI that <span class="accent">Ships</span></h2>
+        <div class="about-text">
+          <p>I'm Ravi Kumar Yadav — an AI &amp; Machine Learning Developer with a passion for turning complex data into intelligent, scalable systems. My work sits at the intersection of deep learning research and production engineering.</p>
+          <p>I specialise in NLP, computer vision, and end-to-end ML pipelines. Whether fine-tuning LLMs for enterprise use cases or deploying real-time inference systems, I bring both technical depth and product thinking to every challenge.</p>
+          <p>Currently open to full-time roles, freelance projects, and research collaborations.</p>
+        </div>
+        <div class="about-pills">
+          <span class="pill">Python</span>
+          <span class="pill">PyTorch</span>
+          <span class="pill">LangChain</span>
+          <span class="pill">MLOps</span>
+          <span class="pill">Computer Vision</span>
+          <span class="pill">NLP / LLMs</span>
+          <span class="pill">AWS</span>
+          <span class="pill">Docker</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <div class="sec-wrap">
+    <div class="anim" style="text-align:center;margin-bottom:3rem">
+      <div class="sec-label" style="justify-content:center">02 // Capabilities</div>
+      <h2 class="sec-title" style="text-align:center">Technical <span class="accent">Arsenal</span></h2>
+    </div>
+    <div class="skills-layout">
+      <div class="skill-tile anim d1">
+        <div class="st-num">01</div><span class="st-icon">🧠</span>
+        <div class="st-name">Machine Learning</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>92%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="92"></div></div></div>
+        <div class="st-tags"><span class="st-tag">Scikit-learn</span><span class="st-tag">XGBoost</span><span class="st-tag">LightGBM</span></div>
+      </div>
+      <div class="skill-tile anim d2">
+        <div class="st-num">02</div><span class="st-icon">🔬</span>
+        <div class="st-name">Deep Learning</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>90%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="90"></div></div></div>
+        <div class="st-tags"><span class="st-tag">PyTorch</span><span class="st-tag">TensorFlow</span><span class="st-tag">Keras</span></div>
+      </div>
+      <div class="skill-tile anim d3">
+        <div class="st-num">03</div><span class="st-icon">💬</span>
+        <div class="st-name">NLP &amp; LLMs</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>88%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="88"></div></div></div>
+        <div class="st-tags"><span class="st-tag">Transformers</span><span class="st-tag">RAG</span><span class="st-tag">LangChain</span></div>
+      </div>
+      <div class="skill-tile anim d4">
+        <div class="st-num">04</div><span class="st-icon">👁️</span>
+        <div class="st-name">Computer Vision</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>85%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="85"></div></div></div>
+        <div class="st-tags"><span class="st-tag">OpenCV</span><span class="st-tag">YOLO</span><span class="st-tag">ViT</span></div>
+      </div>
+      <div class="skill-tile anim d5">
+        <div class="st-num">05</div><span class="st-icon">📊</span>
+        <div class="st-name">Data Engineering</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>82%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="82"></div></div></div>
+        <div class="st-tags"><span class="st-tag">Pandas</span><span class="st-tag">SQL</span><span class="st-tag">Spark</span></div>
+      </div>
+      <div class="skill-tile anim d6">
+        <div class="st-num">06</div><span class="st-icon">☁️</span>
+        <div class="st-name">MLOps &amp; Cloud</div>
+        <div class="st-bar-wrap"><div class="st-bar-label"><span>Proficiency</span><span>80%</span></div><div class="st-bar"><div class="st-bar-fill" data-width="80"></div></div></div>
+        <div class="st-tags"><span class="st-tag">Docker</span><span class="st-tag">MLflow</span><span class="st-tag">AWS</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+  <div class="sec-wrap">
+    <div class="anim">
+      <div class="sec-label">03 // Portfolio</div>
+      <h2 class="sec-title">Featured <span class="accent">Projects</span></h2>
+      <p class="sec-sub">A selection of AI &amp; ML systems built for real-world impact — from NLP to computer vision to predictive analytics.</p>
+    </div>
+    <div class="projects-list">
+      <div class="project-row anim d1">
+        <div class="pr-index">01</div>
+        <div class="pr-body">
+          <div class="pr-type">NLP · LLM · RAG</div>
+          <div class="pr-name">Conversational AI Assistant</div>
+          <p class="pr-desc">End-to-end RAG-based chatbot with domain-specific fine-tuning, context retention and structured knowledge retrieval. Serving 10K+ daily queries in production.</p>
+        </div>
+        <div class="pr-meta"><div class="pr-tags"><span class="pr-tag">LangChain</span><span class="pr-tag">GPT-4</span><span class="pr-tag">FAISS</span><span class="pr-tag">FastAPI</span></div><div class="pr-arrow">›</div></div>
+      </div>
+      <div class="project-row anim d2">
+        <div class="pr-index">02</div>
+        <div class="pr-body">
+          <div class="pr-type">Computer Vision · Edge AI</div>
+          <div class="pr-name">Real-Time Object Detection</div>
+          <p class="pr-desc">YOLOv8-based detection pipeline with TensorRT optimisation achieving 45fps on embedded hardware for industrial quality inspection.</p>
+        </div>
+        <div class="pr-meta"><div class="pr-tags"><span class="pr-tag">YOLOv8</span><span class="pr-tag">TensorRT</span><span class="pr-tag">OpenCV</span><span class="pr-tag">Docker</span></div><div class="pr-arrow">›</div></div>
+      </div>
+      <div class="project-row anim d3">
+        <div class="pr-index">03</div>
+        <div class="pr-body">
+          <div class="pr-type">Predictive ML · Time Series</div>
+          <div class="pr-name">Stock Trend Forecasting Engine</div>
+          <p class="pr-desc">Hybrid LSTM + Transformer model for multi-step financial forecasting with automated feature engineering and full MLflow experiment tracking.</p>
+        </div>
+        <div class="pr-meta"><div class="pr-tags"><span class="pr-tag">PyTorch</span><span class="pr-tag">MLflow</span><span class="pr-tag">Streamlit</span><span class="pr-tag">Pandas</span></div><div class="pr-arrow">›</div></div>
+      </div>
+      <div class="project-row anim d4">
+        <div class="pr-index">04</div>
+        <div class="pr-body">
+          <div class="pr-type">NLP · Classification · Production</div>
+          <div class="pr-name">Sentiment &amp; Intent Engine</div>
+          <p class="pr-desc">Fine-tuned BERT for multi-class sentiment and intent classification, processing 50K+ daily requests at 94% accuracy via serverless AWS deployment.</p>
+        </div>
+        <div class="pr-meta"><div class="pr-tags"><span class="pr-tag">BERT</span><span class="pr-tag">HuggingFace</span><span class="pr-tag">AWS Lambda</span><span class="pr-tag">DynamoDB</span></div><div class="pr-arrow">›</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section id="experience">
+  <div class="section-header">
+    <span class="section-tag">04 // Career</span>
+    <h2 class="v1-title">Work <span class="hl">Experience</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item anim from-left d1">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2023 — Present</div>
+      <div class="timeline-role">AI / ML Developer</div>
+      <div class="timeline-company">Tech Startup / Freelance</div>
+      <ul class="timeline-desc">
+        <li>Designed and deployed RAG-based LLM applications for enterprise clients</li>
+        <li>Optimised deep learning inference pipelines reducing latency by 40%</li>
+        <li>Built automated ML training workflows with CI/CD and model monitoring</li>
+      </ul>
+      <div class="timeline-tags"><span class="tag">PyTorch</span><span class="tag">LangChain</span><span class="tag">AWS</span><span class="tag">Docker</span></div>
+    </div>
+    <div class="timeline-item anim from-left d2">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2022 — 2023</div>
+      <div class="timeline-role">Machine Learning Intern</div>
+      <div class="timeline-company">Data-Driven Company</div>
+      <ul class="timeline-desc">
+        <li>Developed NLP pipelines for document classification and entity extraction</li>
+        <li>Created computer vision modules for quality control in manufacturing</li>
+        <li>Contributed to data preprocessing and feature engineering libraries</li>
+      </ul>
+      <div class="timeline-tags"><span class="tag">Scikit-learn</span><span class="tag">OpenCV</span><span class="tag">spaCy</span></div>
+    </div>
+    <div class="timeline-item anim from-left d3">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2021 — 2022</div>
+      <div class="timeline-role">AI Research Intern</div>
+      <div class="timeline-company">University Research Lab</div>
+      <ul class="timeline-desc">
+        <li>Conducted research on multimodal sentiment analysis architectures</li>
+        <li>Published findings and presented at departmental AI symposium</li>
+        <li>Maintained and extended open-source NLP benchmark datasets</li>
+      </ul>
+      <div class="timeline-tags"><span class="tag">TensorFlow</span><span class="tag">Research</span><span class="tag">Publications</span></div>
+    </div>
+    <div class="timeline-item anim from-left d4">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2019 — 2023</div>
+      <div class="timeline-role">B.Tech — Computer Science</div>
+      <div class="timeline-company">University / College</div>
+      <ul class="timeline-desc">
+        <li>Specialised in AI, ML, and Data Science coursework — CGPA: 8.5/10</li>
+        <li>Final year project: Multimodal sentiment analysis using deep learning</li>
+        <li>President of college AI &amp; Robotics club; won 3 national hackathons</li>
+      </ul>
+      <div class="timeline-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Research</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-tag">05 // Get In Touch</span>
+    <h2 class="v1-title">Contact <span class="hl">Me</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-wrap anim">
+    <div class="contact-info">
+      <div class="contact-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-val">ravi@example.com</div></div></div>
+      <div class="contact-item"><div class="ci-icon">💼</div><div><div class="ci-label">LinkedIn</div><div class="ci-val">linkedin.com/in/ravi</div></div></div>
+      <div class="contact-item"><div class="ci-icon">🐙</div><div><div class="ci-label">GitHub</div><div class="ci-val">github.com/ravikumar</div></div></div>
+      <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Location</div><div class="ci-val">India · Remote OK</div></div></div>
+    </div>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group"><label>Name</label><input type="text" placeholder="Your name"/></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com"/></div>
+      </div>
+      <div class="form-group"><label>Subject</label><input type="text" placeholder="What's this about?"/></div>
+      <div class="form-group"><label>Message</label><textarea placeholder="Tell me about your project or opportunity..."></textarea></div>
+      <button class="btn-primary" style="align-self:flex-start;border:none;">Send Message ›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <p>© 2025 <span>Ravi Kumar Yadav</span> · Built with precision &amp; passion · AI &amp; ML Developer</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+ 
