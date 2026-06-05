@@ -416,20 +416,32 @@
   </div>
   <div class="contact-wrap anim">
     <div class="contact-info">
-      <div class="contact-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-val">misterravi89.8@gmail.com</div></div></div>
-      <div class="contact-item"><div class="ci-icon">💼</div><div><div class="ci-label">LinkedIn</div><div class="ci-val">https://www.linkedin.com/in/ravi-kumar-yadav-5739v-/</div></div></div>
-      <div class="contact-item"><div class="ci-icon">🐙</div><div><div class="ci-label">GitHub</div><div class="ci-val">https://github.com/Yadavji5739v</div></div></div>
-      <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Location</div><div class="ci-val">India · Remote OK</div></div></div>
-    </div>
-    <div class="contact-form">
-      <div class="form-row">
-        <div class="form-group"><label>Name</label><input type="text" placeholder="Your name"/></div>
-        <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com"/></div>
+      <a class="contact-item" href="mailto:misterravi89.8@gmail.com">
+        <div class="ci-icon">📧</div>
+        <div><div class="ci-label">Email</div><div class="ci-val">misterravi89.8@gmail.com</div></div>
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/ravi-kumar-yadav-5739v/" target="_blank" rel="noreferrer noopener">
+        <div class="ci-icon">💼</div>
+        <div><div class="ci-label">LinkedIn</div><div class="ci-val">linkedin.com/in/ravi-kumar-yadav-5739v-/</div></div>
+      </a>
+      <a class="contact-item" href="https://github.com/Yadavji5739v" target="_blank" rel="noreferrer noopener">
+        <div class="ci-icon">🐙</div>
+        <div><div class="ci-label">GitHub</div><div class="ci-val">github.com/Yadavji5739v</div></div>
+      </a>
+      <div class="contact-item">
+        <div class="ci-icon">📍</div>
+        <div><div class="ci-label">Location</div><div class="ci-val">India · Remote OK</div></div>
       </div>
-      <div class="form-group"><label>Subject</label><input type="text" placeholder="What's this about?"/></div>
-      <div class="form-group"><label>Message</label><textarea placeholder="Tell me about your project or opportunity..."></textarea></div>
-      <button class="btn-primary" style="align-self:flex-start;border:none;">Send Message ›</button>
     </div>
+    <form class="contact-form" action="mailto:misterravi89.8@gmail.com" method="post" enctype="text/plain">
+      <div class="form-row">
+        <div class="form-group"><label>Name</label><input type="text" name="Name" placeholder="Your name" required/></div>
+        <div class="form-group"><label>Email</label><input type="email" name="Email" placeholder="your@email.com" required/></div>
+      </div>
+      <div class="form-group"><label>Subject</label><input type="text" name="Subject" placeholder="What&apos;s this about?" required/></div>
+      <div class="form-group"><label>Message</label><textarea name="Message" placeholder="Tell me about your project or opportunity..." required></textarea></div>
+      <button type="submit" class="btn-primary" style="align-self:flex-start;border:none;">Send Message ›</button>
+    </form>
   </div>
 </section>
 
